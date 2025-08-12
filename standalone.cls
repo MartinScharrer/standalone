@@ -799,7 +799,7 @@
     \def\sa@convert@command{\inkscapeexe\space 
         --pdf-poppler \sa@inkscape@bgcolor\space
         --export-type="\expandafter\@gobble\outext"
-        --pdf-page=\pagenum\space
+        --pages=\pagenum\space
         -o \outfile\space \infile}
     \sa@convert@perpagetrue
     \def\sa@multi@pagemark{\pagenum}%
